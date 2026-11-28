@@ -48,11 +48,7 @@ export default function AboutUs() {
         // img: "/team/nitesh.jpg", 
       },
       
-      {
-        name: "Parul Bopche",
-        role: "UI/UX Designer , Frontend Developer",
-        // img: "/team/parul.jpg",
-      },
+   
     ].map((member, index) => (
       <div
         key={index}
